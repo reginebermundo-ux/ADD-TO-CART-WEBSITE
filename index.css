@@ -1,0 +1,20 @@
+* {
+  margin: 10px;
+}
+
+p {
+  color: white;
+  /*background-color: rgb(32, 68, 32);*/
+
+  /*border-width: 2px;
+  border-style: solid;
+  border-color: black;*/
+  background-image: url(./pan.webp);
+  background-size: contain;
+  background-position: center;
+  border: 1px solid orange;
+  opacity: 1;
+  /*border-radius: 2px;*/
+  /*border-bottom-left-radius: 4px;*/
+  border-radius: 0px 0px 4px 4px;
+}
